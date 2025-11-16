@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Cosméticos Mercy</string>
+    <string name="hello_world">¡Hola Mundo!</string>
+    <string name="button_text">Presiona aquí</string>
+    <string name="hint_nombre">Escribe tu nombre</string>
+    <string name="error_nombre_vacio">Por favor ingresa tu nombre</string>
+    <string name="welcome_message">Bienvenido %1$s</string>
+</resources>
